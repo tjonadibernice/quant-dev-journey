@@ -10,6 +10,6 @@ One entry per week, newest at the top. Three lines each:
 
 ## Week 1: Setup
 
-- **Clicked:**
-- **Confusing:**
+- **Clicked:** matplotlib
+- **Confusing:** math
 - **Next:**
